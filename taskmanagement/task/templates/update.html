@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Add your tasks here</h3>
+<form method="post">
+    {% csrf_token %}
+    <label for="">task name</label>
+    <input type="text" id="title" placeholder="enter your task name" value="{{d.name}}" name="title" required>
+    <br>
+    <label for="">task description</label>
+    <input type="text" id="desc" placeholder="enter your task description" name="desc" value="{{d.desc}}">
+    <br>
+    <label for="">task deadline</label>
+    <input type="date" id="deadline" place="enter details" name="deadline" value="{{d.deadline}}">
+    <br>
+    <button>submit</button>
+</form>
+{% endblock %}

@@ -1,0 +1,18 @@
+.heading{
+    text-align: center;
+    background-color:chocolate;
+    color:aquamarine
+}
+.subheading{
+    display: flex;
+    justify-content: space-between;
+
+}
+.footer{
+    position:fixed;
+    bottom: 0px;
+    text-align: center;
+    width: 100%;
+    background-color:brown;
+    color:cornsilk;
+}

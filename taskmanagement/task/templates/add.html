@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3 style="text-align:center;">Add your tasks here</h3>
+<fieldset>
+<form method="post" style="text-align:center;">
+    {% csrf_token %}
+    <label for="">Task Name:</label>
+    <input type="text"  placeholder="enter your task name"  name="title" required>
+    <br><br>
+    <label for="">Task Description:</label>
+    <input type="text"  placeholder="enter your task description" name="desc" >
+    <br><br>
+    <label for="">Task Deadline:</label>
+    <input type="date"  place="enter details" name="deadline" >
+    <br><br>
+    <button>Submit</button>
+</form>
+</fieldset>
+{% endblock %}
